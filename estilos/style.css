@@ -4,7 +4,7 @@
 }
 
 body {
-    background-color: rgb(185, 123, 243);
+    background-color: #acacff;
 }
 
 main {
@@ -13,4 +13,14 @@ main {
     margin: auto;
     padding: 10px;
     box-shadow: 3px 3px 5px rgba(0, 0, 0, 0.39);
+}
+
+h1 {
+    font-size: 2em;
+    color: rgb(58, 0, 112);
+}
+
+h2 {
+    font-size: 1.5em;
+    color: rgb(58, 0, 112);
 }
