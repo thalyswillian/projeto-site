@@ -17,7 +17,7 @@ Fiz este projeto acompanhando as aulas do professor Gustavo Guanabara, do [Curso
 
 ## Como ver
 
-É só abrir o arquivo `index.html` no navegador.
+O site está publicado em [thalyswillian.github.io/projeto-site](https://thalyswillian.github.io/projeto-site/).
 
 ## Licença
 
